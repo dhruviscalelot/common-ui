@@ -1,0 +1,307 @@
+/* prime react date start */
+.p-calendar {
+  position: relative;
+}
+
+.p-calendar .p-inputtext {}
+
+.p-calendar .p-datepicker-trigger {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  border: none;
+  background: transparent;
+  color: #4A3933;
+  width: auto;
+  height: auto;
+  padding: 0;
+  z-index: 2;
+}
+
+/* Calendar Panel - Width & Height */
+.p-datepicker {
+  width: 420px !important;
+  min-width: 420px !important;
+  padding: 8px !important;
+  /* border-radius: 12px !important; */
+  box-shadow: 0px 8px 32px rgba(12, 26, 36, 0.12) !important;
+  border: 1px solid #e5e7eb !important;
+  /* background: #ffffff !important; */
+  /* font-family: 'Lexend', sans-serif !important; */
+}
+
+/* prime react date end */
+
+
+
+
+
+
+
+
+/* react-country-state-city start css */
+.stdropdown-container {
+  border: 1px solid #D7D3CA !important;
+  border-radius: 4px !important;
+  background-color: #F1F1F1 !important;
+  font-family: inherit !important;
+  margin-top: 0.25rem !important;
+  transition: all 0.2s ease-in-out;
+}
+
+.stdropdown-container:focus-within,
+.stdropdown-container:hover {
+  /* border-color: #242320 !important; */
+}
+
+.stdropdown-input {
+  padding: 0.65rem 0.85rem !important;
+  color: #242320 !important;
+  font-size: 14px !important;
+  border: none !important;
+  background: transparent !important;
+}
+
+.stdropdown-input input {
+  font-family: inherit !important;
+  font-size: 14px !important;
+  color: #242320 !important;
+  background: transparent !important;
+}
+
+.stdropdown-menu {
+  border: 1px solid #D7D3CA !important;
+  border-radius: 0.75rem !important;
+  box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.1) !important;
+  background-color: #FFFFFF !important;
+  max-height: 200px !important;
+  margin-top: 6px !important;
+  padding: 6px 0 !important;
+  z-index: 100 !important;
+}
+
+.stdropdown-menu:empty {
+  display: none !important;
+}
+
+.stsearch-box {
+  padding: 6px 10px !important;
+}
+
+.stsearch-box input {
+  width: 100% !important;
+  box-sizing: border-box !important;
+  border: none !important;
+  border-radius: 0 !important;
+  padding: 6px 10px !important;
+  font-size: 14px !important;
+  outline: none !important;
+}
+
+.stdropdown-item {
+  padding: 8px 14px !important;
+  font-size: 14px !important;
+  color: #242320 !important;
+  transition: background-color 0.15s ease !important;
+}
+
+.stdropdown-item:hover {
+  background-color: #F6F0E6 !important;
+  color: #795A32 !important;
+}
+
+.stdropdown-item.selected {
+  background-color: #924545 !important;
+  color: #FFFFFF !important;
+}
+
+/* react-country-state-city end css */
+
+
+/* Start Phone Input css */
+.react-tel-input {
+  font-family: inherit !important;
+  font-size: 14px !important;
+  margin-top: 0.25rem !important;
+  width: 100% !important;
+}
+
+.react-tel-input .form-control {
+  width: 100% !important;
+  height: auto !important;
+  padding: 0.65rem 0.85rem 0.65rem 54px !important;
+  font-family: inherit !important;
+  font-size: 14px !important;
+  line-height: 1.4 !important;
+  color: #242320 !important;
+  background-color: #F1F1F1 !important;
+  border: 1px solid #D7D3CA !important;
+  border-radius: 4px !important;
+  outline: none !important;
+  transition: all 0.2s ease-in-out;
+}
+
+.react-tel-input .flag-dropdown {
+  background-color: transparent !important;
+  border: none !important;
+  border-right: 1px solid #D7D3CA !important;
+  border-radius: 4px 0 0 4px !important;
+}
+
+.react-tel-input .flag-dropdown.open,
+.react-tel-input .flag-dropdown:hover,
+.react-tel-input .flag-dropdown:focus,
+.react-tel-input .selected-flag:hover,
+.react-tel-input .selected-flag:focus {
+  background-color: transparent !important;
+}
+
+.react-tel-input .selected-flag {
+  width: 44px !important;
+  padding: 0 0 0 12px !important;
+  border-radius: 4px 0 0 4px !important;
+}
+
+.react-tel-input .country-list {
+  width: 300px !important;
+  max-height: 220px !important;
+  margin: 6px 0 0 0 !important;
+  padding: 0 0 6px 0 !important;
+  overflow-x: hidden !important;
+  overflow-y: auto !important;
+  background-color: #FFFFFF !important;
+  border: 1px solid #D7D3CA !important;
+  border-radius: 0.75rem !important;
+  box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.1) !important;
+  z-index: 100 !important;
+}
+
+.react-tel-input .country-list .search {
+  position: sticky !important;
+  top: 0 !important;
+  display: flex !important;
+  align-items: center !important;
+  gap: 6px !important;
+  padding: 8px 10px !important;
+  background-color: #FFFFFF !important;
+  border-bottom: 1px solid #ECEAE4 !important;
+  z-index: 2 !important;
+}
+
+.react-tel-input .country-list .search-emoji {
+  font-size: 14px !important;
+  line-height: 1 !important;
+  flex-shrink: 0 !important;
+}
+
+.react-tel-input .country-list .search-box {
+  flex: 1 !important;
+  width: 100% !important;
+  min-width: 0 !important;
+  box-sizing: border-box !important;
+  margin-left: 0 !important;
+  padding: 6px 10px !important;
+  font-family: inherit !important;
+  font-size: 14px !important;
+  color: #242320 !important;
+  border: 1px solid #D7D3CA !important;
+  border-radius: 4px !important;
+  outline: none !important;
+}
+
+.react-tel-input .country-list .country {
+  display: flex !important;
+  align-items: center !important;
+  padding: 8px 14px !important;
+  font-size: 14px !important;
+  color: #242320 !important;
+  text-align: left !important;
+  transition: background-color 0.15s ease !important;
+}
+
+.react-tel-input .country-list .country .flag {
+  margin-top: 0 !important;
+  margin-right: 8px !important;
+  flex-shrink: 0 !important;
+}
+
+.react-tel-input .country-list .country:hover,
+.react-tel-input .country-list .country.highlight {
+  background-color: #F6F0E6 !important;
+  color: #795A32 !important;
+}
+
+.react-tel-input .country-list .country .dial-code {
+  color: inherit !important;
+  opacity: 0.75;
+}
+
+/* End  Phone Input css */
+
+
+
+
+
+/* start css prime react dropdown */
+/* Dropdown container */
+.p-dropdown {
+  height: 44px;
+  border-radius: 10px;
+  background-color: #F1F1F1 !important;
+  border: 1px solid #D7D3CA !important;
+}
+
+.p-dropdown:not(.p-disabled):hover,
+.p-dropdown:not(.p-disabled).p-focus {
+  border-color: #795A32 !important;
+  box-shadow: none !important;
+}
+
+/* Selected value */
+.p-dropdown .p-dropdown-label {
+  display: flex;
+  align-items: center;
+  height: 100%;
+  padding: 0 12px;
+  line-height: normal !important;
+  color: #242320 !important;
+  background-color: transparent !important;
+}
+
+/* Dropdown trigger */
+.p-dropdown .p-dropdown-trigger {
+  width: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #242320 !important;
+  background-color: transparent !important;
+}
+
+/* Dropdown panel */
+.p-dropdown-panel {
+  background-color: #FFFFFF !important;
+  border: 1px solid #D7D3CA !important;
+  border-radius: 10px !important;
+  box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.1) !important;
+}
+
+.p-dropdown-panel .p-dropdown-items .p-dropdown-item {
+  color: #242320 !important;
+  background-color: transparent !important;
+  transition: background-color 0.15s ease !important;
+}
+
+.p-dropdown-panel .p-dropdown-items .p-dropdown-item:not(.p-highlight):not(.p-disabled):hover,
+.p-dropdown-panel .p-dropdown-items .p-dropdown-item:not(.p-highlight):not(.p-disabled).p-focus {
+  background-color: #F6F0E6 !important;
+  color: #795A32 !important;
+}
+
+.p-dropdown-panel .p-dropdown-items .p-dropdown-item.p-highlight {
+  background-color: #924545 !important;
+  color: #FFFFFF !important;
+}
+
+/* end css prime react dropdown */

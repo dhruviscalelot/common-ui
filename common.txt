@@ -1,0 +1,17 @@
+dropdown
+react-phone
+mui-datepicker
+quill--->text-editor
+prime-react------------->dropdown css
+formik--yup validation
+react-country-state-city
+react-phone-input-2
+
+===========================================================================
+Date picker for the below packages name used:
+npm i @mui/x-date-pickers
+npm i primereact
+
+
+react quill rich text editor below packages:
+npm i quill
