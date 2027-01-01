@@ -7,6 +7,7 @@ import DatePicker from './common/DatePicker/DatePicker'
 import CountryStateCity from './common/CountryStateCity/CountryStateCity'
 import PhoneInput from './common/PhoneInput/PhoneInput'
 import DemoDropdown from './common/Dropdown/DemoDropdown'
+import AgGridTable from './common/AgGridTable/AgGridTable'
 
 function App() {
   const [count, setCount] = useState(0)
@@ -17,6 +18,7 @@ function App() {
       <CountryStateCity />
       <PhoneInput />
       <DemoDropdown />
+      <AgGridTable />
     </>
   )
 }
